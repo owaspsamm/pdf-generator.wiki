@@ -1,1 +1,0 @@
-To generate a new PDF manually, just go to Actions, click on Generate PDF Action and then Run workflow manually.
